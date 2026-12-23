@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Husnain Mehmood, AI and Automation Engineer" width="100%" />
+<img src="assets/banner-v2.svg" alt="Husnain Mehmood, AI and Automation Engineer" width="100%" />
 
 [![Hire me](https://img.shields.io/badge/Hire_me-Email-9B0214?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com?subject=Role%20opportunity%20for%20Husnain%20Mehmood)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Code-14213D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusnainMehmood5290/itshusnain)
@@ -15,7 +15,7 @@ Open to **remote and local roles** from Lahore, Pakistan.
 
 ## Manual Task Killer
 
-<img src="assets/killer.svg" alt="Manual Task Killer, five manual tasks eliminated one by one" width="100%" />
+<img src="assets/killer-v2.svg" alt="Manual Task Killer, five manual tasks eliminated one by one" width="100%" />
 
 ## Selected systems
 
