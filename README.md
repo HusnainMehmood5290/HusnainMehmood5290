@@ -7,7 +7,7 @@
 <img src="assets/typing.svg" alt="I help teams cut manual work" />
 
 [![Hire me](https://img.shields.io/badge/Hire_me-Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com?subject=Role%20opportunity%20for%20Husnain%20Mehmood)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Code-0F1F38?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusnainMehmood5290/itshusnain)
+[![Portfolio](https://img.shields.io/badge/Portfolio-itshusnain.cv-0F1F38?style=for-the-badge&logo=github&logoColor=white)](https://itshusnain.cv)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/husnainmehmood)
 [![Email](https://img.shields.io/badge/husnainmehmood5290%40gmail.com-21262D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com)
 
