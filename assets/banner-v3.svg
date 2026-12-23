@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Husnain Mehmood, AI and Automation Engineer">
+  <rect width="1200" height="320" rx="24" fill="#0f1f38"/>
+  <!-- subtle animated workflow dots and lines -->
+  <g stroke="#2dd4bf" stroke-width="2" opacity="0.35" fill="none">
+    <path d="M760 250 L860 170 L960 220 L1070 120"/>
+    <path d="M720 110 L830 80 L950 130 L1080 70"/>
+  </g>
+  <g fill="#2dd4bf">
+    <circle cx="760" cy="250" r="7"><animate attributeName="r" values="6;10;6" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="170" r="7"><animate attributeName="r" values="6;10;6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="220" r="7"><animate attributeName="r" values="6;10;6" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1070" cy="120" r="7"><animate attributeName="r" values="6;10;6" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="110" r="5" opacity="0.7"/>
+    <circle cx="830" cy="80" r="5" opacity="0.7"/>
+    <circle cx="950" cy="130" r="5" opacity="0.7"/>
+    <circle cx="1080" cy="70" r="5" opacity="0.7"/>
+  </g>
+  <g fill="#ffffff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14">
+    <rect x="792" y="238" width="92" height="28" rx="14" fill="#1b3358"/>
+    <text x="838" y="257" text-anchor="middle">Discover</text>
+    <rect x="892" y="158" width="92" height="28" rx="14" fill="#1b3358"/>
+    <text x="938" y="177" text-anchor="middle">Qualify</text>
+    <rect x="992" y="208" width="92" height="28" rx="14" fill="#1b3358"/>
+    <text x="1038" y="227" text-anchor="middle">Automate</text>
+  </g>
+
+  <text x="64" y="78" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="4" fill="#2dd4bf">AI AND AUTOMATION ENGINEER</text>
+  <text x="62" y="146" font-family="Georgia,'Times New Roman',serif" font-size="64" font-weight="700" fill="#ffffff">Husnain Mehmood</text>
+
+  <!-- typing-style rotating line -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#cbd5e1">
+    <text x="64" y="202" opacity="0">I help teams cut manual work.
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="64" y="202" opacity="0">Production n8n and AI agent systems.
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.5;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="64" y="202" opacity="0">Private RAG over company knowledge.
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.72;0.75;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="64" y="202" opacity="0">Lead pipelines that run themselves.
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <rect x="64" y="232" width="10" height="26" fill="#2dd4bf">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="92" y="253" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">2.5+ years · Lahore, Pakistan · Open to remote and local roles</text>
+</svg>

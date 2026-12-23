@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/banner-v2.svg" alt="Husnain Mehmood, AI and Automation Engineer" width="100%" />
+<img src="assets/banner-v3.svg" alt="Husnain Mehmood, AI and Automation Engineer" width="100%" />
 
-[![Hire me](https://img.shields.io/badge/Hire_me-Email-9B0214?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com?subject=Role%20opportunity%20for%20Husnain%20Mehmood)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Code-14213D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusnainMehmood5290/itshusnain)
+[![Hire me](https://img.shields.io/badge/Hire_me-Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com?subject=Role%20opportunity%20for%20Husnain%20Mehmood)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Code-0F1F38?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusnainMehmood5290/itshusnain)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/husnainmehmood)
 [![Email](https://img.shields.io/badge/husnainmehmood5290%40gmail.com-21262D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com)
 
@@ -13,9 +13,15 @@ AI and Automation Engineer with **2.5+ years** in enterprise, startup and produc
 
 Open to **remote and local roles** from Lahore, Pakistan.
 
-## Manual Task Killer
+## What I automate
 
-<img src="assets/killer-v2.svg" alt="Manual Task Killer, five manual tasks eliminated one by one" width="100%" />
+| Manual work | What replaces it |
+| --- | --- |
+| Data entry | Systems that capture and store it once |
+| Copy paste between tools | Integrations that keep tools in sync |
+| Checking leads by hand | Discovery, enrichment and qualification pipelines |
+| Follow up emails | Timed, tracked outreach with human approval |
+| Making invoices | Sales-to-invoice automation with reminders |
 
 ## Selected systems
 
@@ -121,8 +127,8 @@ Check them yourself. Every one has a public verify link.
 
 <div align="center">
 
-**Thank you for visiting.**
+**Thanks for stopping by.**
 
-Have a great time ahead.
+Open to remote and local roles. The fastest way to reach me is email.
 
 </div>
