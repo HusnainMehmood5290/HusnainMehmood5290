@@ -118,15 +118,6 @@ Check them yourself. Every one has a public verify link.
 
 **Process first, tool second.** Rank fixes by impact and feasibility. Monitoring, error handling and human approval where risk needs one. Production systems, not demos.
 
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=HusnainMehmood5290&show_icons=true&hide_border=true&bg_color=0F1F38&title_color=2DD4BF&text_color=E2E8F0&icon_color=2DD4BF" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HusnainMehmood5290&layout=compact&hide_border=true&bg_color=0F1F38&title_color=2DD4BF&text_color=E2E8F0" alt="Most used languages" height="165" />
-
-</div>
-
 ## Contribution snake
 
 <div align="center">
