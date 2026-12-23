@@ -102,20 +102,30 @@ Check them yourself. Every one has a public verify link.
 
 **AI Systems and RAG** · **Automation and Agents** · **Data Extraction and Lead Pipelines** · **Full-Stack Products**
 
-<p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,postgres,docker,git,github&theme=dark" alt="Python, TypeScript, React, Node.js, PostgreSQL, Docker, Git and GitHub" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Apify-97D700?style=for-the-badge&logo=apify&logoColor=white" alt="Apify" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Apollo-0F1F38?style=for-the-badge" alt="Apollo" />
+  <img src="https://img.shields.io/badge/Smartlead-0F766E?style=for-the-badge" alt="Smartlead" />
 </p>
 
 ## How I work
 
 **Process first, tool second.** Rank fixes by impact and feasibility. Monitoring, error handling and human approval where risk needs one. Production systems, not demos.
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=HusnainMehmood5290&show_icons=true&hide_border=true&bg_color=0F1F38&title_color=2DD4BF&text_color=E2E8F0&icon_color=2DD4BF" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HusnainMehmood5290&layout=compact&hide_border=true&bg_color=0F1F38&title_color=2DD4BF&text_color=E2E8F0" alt="Most used languages" height="165" />
+
+</div>
 
 ## Contribution snake
 
