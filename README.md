@@ -15,15 +15,7 @@ Open to **remote and local roles** from Lahore, Pakistan.
 
 ## Manual Task Killer
 
-> Manual work is dying. I build what replaces it.
-
-| Task | Status |
-| --- | --- |
-| ~~Data entry~~ | **ELIMINATED** |
-| ~~Copy paste between tools~~ | **ELIMINATED** |
-| ~~Checking leads by hand~~ | **ELIMINATED** |
-| ~~Follow up emails~~ | **ELIMINATED** |
-| ~~Making invoices~~ | **ELIMINATED** |
+<img src="assets/killer.svg" alt="Manual Task Killer, five manual tasks eliminated one by one" width="100%" />
 
 ## Selected systems
 
@@ -118,6 +110,14 @@ Check them yourself. Every one has a public verify link.
 ## How I work
 
 **Process first, tool second.** Rank fixes by impact and feasibility. Monitoring, error handling and human approval where risk needs one. Production systems, not demos.
+
+## Contribution snake
+
+<div align="center">
+
+![Contribution snake](https://raw.githubusercontent.com/HusnainMehmood5290/HusnainMehmood5290/output/github-contribution-grid-snake.svg)
+
+</div>
 
 <div align="center">
 
