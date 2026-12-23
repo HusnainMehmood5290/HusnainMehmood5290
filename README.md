@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-v3.svg" alt="Husnain Mehmood, AI and Automation Engineer" width="100%" />
+# HUSNAIN MEHMOOD
+
+### AI AND AUTOMATION ENGINEER | AGENTIC WORKFLOWS | PRODUCTION SYSTEMS
+
+<img src="assets/typing.svg" alt="I help teams cut manual work" />
 
 [![Hire me](https://img.shields.io/badge/Hire_me-Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com?subject=Role%20opportunity%20for%20Husnain%20Mehmood)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Code-0F1F38?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusnainMehmood5290/itshusnain)
@@ -13,7 +17,9 @@ AI and Automation Engineer with **2.5+ years** in enterprise, startup and produc
 
 Open to **remote and local roles** from Lahore, Pakistan.
 
-## What I automate
+> Automation is not about replacing people. It is about removing the work nobody wanted.
+
+## `what_i_automate`
 
 | Manual work | What replaces it |
 | --- | --- |
@@ -23,7 +29,7 @@ Open to **remote and local roles** from Lahore, Pakistan.
 | Follow up emails | Timed, tracked outreach with human approval |
 | Making invoices | Sales-to-invoice automation with reminders |
 
-## Selected systems
+## `selected_systems`
 
 Click a system to open it.
 
@@ -80,13 +86,13 @@ Parent-document retrieval, PDF ingestion, source citations, tests and Docker. Pu
 
 </details>
 
-## Proof
+## `proof`
 
 | 20% | 78% | 10 min |
 | --- | --- | --- |
 | HR workload returned to the team | Automation instance load removed | Saved per client call on invoicing |
 
-## Certifications
+## `certifications`
 
 Check them yourself. Every one has a public verify link.
 
@@ -98,7 +104,7 @@ Check them yourself. Every one has a public verify link.
 | <img src="assets/logo-make.svg" alt="Make logo" width="44" /> | **Make Foundation** | Make · May 2025 | [Verify](https://www.credly.com/badges/ccdadb6a-ca85-4832-9d3e-db7c3f127f53/linked_in_profile) |
 | <img src="assets/logo-microsoft.svg" alt="Microsoft logo" width="44" /> | **Career Essentials in Generative AI** | Microsoft · Mar 2025 | [Verify](https://www.linkedin.com/learning/certificates/fb0ed7693f656787195d7975a05fc0ca7f6b96cce2d61b330ac79ca7c82b6e04/) |
 
-## What I do
+## `what_i_do`
 
 **AI Systems and RAG** · **Automation and Agents** · **Data Extraction and Lead Pipelines** · **Full-Stack Products**
 
@@ -114,11 +120,26 @@ Check them yourself. Every one has a public verify link.
   <img src="https://img.shields.io/badge/Smartlead-0F766E?style=for-the-badge" alt="Smartlead" />
 </p>
 
-## How I work
+## `currently_building`
+
+```python
+class CurrentFocus:
+    primary = "AI agents that do real work"
+    building = [
+        "Production automation with human approval",
+        "Private RAG over company knowledge",
+        "Lead pipelines from discovery to outreach",
+    ]
+
+    def objective(self):
+        return "Less manual work. More room to grow."
+```
+
+## `how_i_work`
 
 **Process first, tool second.** Rank fixes by impact and feasibility. Monitoring, error handling and human approval where risk needs one. Production systems, not demos.
 
-## Contribution snake
+## `contribution_snake`
 
 <div align="center">
 

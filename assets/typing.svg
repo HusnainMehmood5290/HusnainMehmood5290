@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="36" viewBox="0 0 760 36" role="img" aria-label="I help teams cut manual work">
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#0f766e" text-anchor="middle">
+<text x="380" y="24" opacity="0">I help teams cut manual work<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.22;.25;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="380" y="24" opacity="0">Production n8n and AI agent systems<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.25;.28;.47;.5;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="380" y="24" opacity="0">Private RAG over company knowledge<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.53;.72;.75;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="380" y="24" opacity="0">Lead pipelines that run themselves<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.75;.78;.97;1" dur="12s" repeatCount="indefinite"/></text>
+</g></svg>
