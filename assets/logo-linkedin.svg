@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="LinkedIn logo">
+  <rect width="96" height="96" rx="18" fill="#ffffff"/>
+  <rect x="18" y="18" width="60" height="60" rx="10" fill="#0a66c2"/>
+  <circle cx="34" cy="34" r="6" fill="#ffffff"/>
+  <rect x="28" y="44" width="12" height="26" fill="#ffffff"/>
+  <path d="M46 70V44h11v4q4-6 12-6q13 0 13 15v13H70V58q0-7-6-7t-7 7v12z" fill="#ffffff" transform="translate(-6 0)"/>
+</svg>

@@ -1,96 +1,128 @@
 <div align="center">
 
-# Husnain Mehmood
+<img src="assets/banner.svg" alt="Husnain Mehmood, AI and Automation Engineer" width="100%" />
 
-### AI Automation Engineer · n8n & Agentic Workflow Specialist · Backend Developer
-
-I build production systems that move **information, decisions, and follow-up** through a business.
-
-[![Book a call](https://img.shields.io/badge/Book_a_Call-Google_Calendar-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://calendar.app.google/2mrdxZvQCn7Vrawh8)
-[![Email](https://img.shields.io/badge/Email-husnainmehmood5290@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com)
+[![Hire me](https://img.shields.io/badge/Hire_me-Email-9B0214?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com?subject=Role%20opportunity%20for%20Husnain%20Mehmood)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Code-14213D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusnainMehmood5290/itshusnain)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/husnainmehmood)
-[![Portfolio](https://img.shields.io/badge/Portfolio-husnain.agenticflow.me-EA4B71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://husnain.agenticflow.me)
+[![Email](https://img.shields.io/badge/husnainmehmood5290%40gmail.com-21262D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:husnainmehmood5290@gmail.com)
 
 </div>
 
-> **Have a slow, manual, or fragile handoff in your business?** Email me the workflow in 2-3 lines, or [book a call](https://calendar.app.google/2mrdxZvQCn7Vrawh8). Every manual handoff is a lead, task, or follow-up that can go cold.
+AI and Automation Engineer with **2.5+ years** in enterprise, startup and product teams. I find the repetitive work, check what is feasible, then build the system and own it after launch.
 
-## About Me
+Open to **remote and local roles** from Lahore, Pakistan.
 
-I am a hands-on **AI Automation Engineer and technical founder/team lead**. I design, build, deploy, and improve workflow systems that connect business operations to reliable technical routes.
+## Manual Task Killer
 
-My work spans n8n orchestration, API integrations, AI classification and scoring, private RAG, semantic search, voice agents, databases, backend systems, and internal operational tools.
+> Manual work is dying. I build what replaces it.
 
-I focus on the process first, then choose the simplest architecture that can be tested, maintained, and handed over.
+| Task | Status |
+| --- | --- |
+| ~~Data entry~~ | **ELIMINATED** |
+| ~~Copy paste between tools~~ | **ELIMINATED** |
+| ~~Checking leads by hand~~ | **ELIMINATED** |
+| ~~Follow up emails~~ | **ELIMINATED** |
+| ~~Making invoices~~ | **ELIMINATED** |
 
-## My Stack
+## Selected systems
 
-<p align="center">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Retell_AI-B8663D?style=for-the-badge" alt="Retell AI" />
-</p>
+Click a system to open it.
 
-## Selected Systems I Have Built
+<details open>
+<summary><b>Sales stopped chasing unqualified leads</b></summary>
 
-| System | What it does | In plain words | Technologies |
-| --- | --- | --- | --- |
-| **Lead Generation Pipelines** | Scrapes, enriches, scores, deduplicates, and routes qualified leads into outreach workflows. | Saves about **3 hours of manual work every day**, and only qualified leads reach your sales team. | Apify · Groq · Apollo.io · PostgreSQL · SmartLead · n8n |
-| **[Parent-Document RAG Chatbot](https://github.com/HusnainMehmood5290/RAG)** *(open source)* | Embeds small chunks for precise search, then returns the full parent section to the LLM. Includes idempotent PDF ingestion, source citations, tests, and Docker. | A chatbot that answers from your own PDFs and shows exactly where each answer came from. | LangChain · ChromaDB · Gemini · Streamlit · Docker |
-| **Private HR Knowledge Assistant** | On-premise RAG for SNGPL's HR division, with local inference and no external API calls. | Staff get HR answers instantly, and no data leaves the company. | LangChain · ChromaDB · Llama (local) · llama.cpp |
-| **Software Finder Voice Agent** | Conducts structured inbound qualification and recommends vendors through semantic matching. | A voice agent that qualifies callers and matches them to the right vendor. | Retell AI · OpenAI · n8n · PostgreSQL |
-| **Internal Business Tools** | Full-stack systems for access control, payment history, inventory, and analytics. | Your day-to-day operations in one dashboard instead of spreadsheets. | Python · FastAPI · React · PostgreSQL · Docker |
-
-## Inside the Lead Generation System
-
-**1. Lead discovery.** Scheduled or Telegram-triggered runs pull businesses from Google Maps by city, deduplicate them against the database, check that each website is live, and store raw or rejected leads in PostgreSQL, with Telegram alerts along the way.
+Five connected workflows: discovery, enrichment, verification, outreach sync and monitoring. State-aware recovery after failure, human approval before outreach, and modular sub-workflows that removed **78% of instance load**. Live in production.
 
 ![Lead discovery workflow](assets/lead-discovery-workflow.png)
 
-**2. AI qualification.** Each lead's website is fetched and classified, an LLM picks which pages matter and extracts evidence about the business's stack and services, and a rules step decides the outcome. Every decision is saved with an audit log. Qualified leads are pushed to Google Sheets with contact emails, and daily reports go out by email, Telegram, and HTML.
+*Lead discovery workflow.*
 
 ![Lead qualification workflow](assets/Lead-qualification-workflow.png)
 
-## How I Work
+*Lead qualification workflow.*
 
-1. **Discovery call:** you walk me through the process and where it breaks.
-2. **Scope and plan:** inputs, outputs, error paths, and ownership are defined before building.
-3. **Build and test:** the simplest architecture that works, tested against real data.
-4. **Handoff:** documentation, monitoring, and a system your team can run.
+**Stack:** n8n · Apify · Apollo · Smartlead · PostgreSQL
 
-**Best fit:** businesses with a repeated operational handoff (leads, follow-ups, document Q&A, qualification) that is slow, manual, or hard to track.
-**Not a fit:** one-off demos or throwaway prototypes. I build for production.
+</details>
 
-## Engineering Principles
+<details>
+<summary><b>HR team got 20% of its time back</b></summary>
 
-> Use AI where language, judgment, or similarity matters. Use deterministic rules where identity, thresholds, retries, and records must remain consistent.
+Enterprise knowledge assistant over 100 to 150 page policy manuals. Cleaning, OCR, parent-child retrieval and a locally hosted model, so company data stayed in house. HR workload down about **20%**.
 
-Production automation needs more than a successful demo. It needs defined inputs and outputs, clear ownership, error paths, deduplication, approval boundaries, monitoring, and a maintainable handoff.
+**Stack:** LangChain · ChromaDB · Local LLM · Python
 
-## Currently Focused On
+</details>
 
-- Production n8n and agentic workflow systems
-- Private and on-premise RAG deployments
-- Voice qualification and recommendation agents
-- Lead generation, enrichment, scoring, and campaign operations
-- SEO, content, and publishing automation
-- Backend systems and custom internal tools
+<details>
+<summary><b>Invoices stopped waiting on people</b></summary>
 
-## Let's Talk
+Call transcripts checked for closed deals, package questionnaire, invoices and reminders sent automatically. About **10 minutes saved per client call**.
 
-If a repeated operational handoff is costing you leads, time, or follow-ups, that is the kind of problem I like to fix.
+**Stack:** n8n · APIs · PostgreSQL
 
-- 📅 **[Book a call](https://calendar.app.google/2mrdxZvQCn7Vrawh8)**
-- ✉️ **[husnainmehmood5290@gmail.com](mailto:husnainmehmood5290@gmail.com)**
-- 💼 [LinkedIn](https://www.linkedin.com/in/husnainmehmood) · 🌐 [Portfolio](https://husnain.agenticflow.me)
+</details>
+
+<details>
+<summary><b>One system replaced the registers</b></summary>
+
+Customers, inventory, sales, installments and reports in one full-stack product with custom roles and access control.
+
+**Stack:** React · Node · PostgreSQL · PWA
+
+</details>
+
+<details>
+<summary><b>Open-source RAG implementation</b></summary>
+
+Parent-document retrieval, PDF ingestion, source citations, tests and Docker. Public code you can read: [HusnainMehmood5290/RAG](https://github.com/HusnainMehmood5290/RAG)
+
+**Stack:** LangChain · ChromaDB · Gemini · Streamlit · Docker
+
+</details>
+
+## Proof
+
+| 20% | 78% | 10 min |
+| --- | --- | --- |
+| HR workload returned to the team | Automation instance load removed | Saved per client call on invoicing |
+
+## Certifications
+
+Check them yourself. Every one has a public verify link.
+
+|  | Certification | Issuer |  |
+| --- | --- | --- | --- |
+| <img src="assets/logo-anthropic.svg" alt="Anthropic logo" width="44" /> | **Claude with Amazon Bedrock** | Anthropic · Mar 2026 | [Verify](https://verify.skilljar.com/c/ntukpz2ueep8) |
+| <img src="assets/logo-anthropic.svg" alt="Anthropic logo" width="44" /> | **Claude 101** | Anthropic · Mar 2026 | [Verify](https://verify.skilljar.com/c/tdu96cs3znh9) |
+| <img src="assets/logo-linkedin.svg" alt="LinkedIn logo" width="44" /> | **Build AI Agents and Automate Workflows with n8n** | LinkedIn · Dec 2025 | [Verify](https://www.linkedin.com/learning/certificates/2060db191605f4de3b21180072600e1696a2fd9a6940c55f07ba4d92f79138a5/) |
+| <img src="assets/logo-make.svg" alt="Make logo" width="44" /> | **Make Foundation** | Make · May 2025 | [Verify](https://www.credly.com/badges/ccdadb6a-ca85-4832-9d3e-db7c3f127f53/linked_in_profile) |
+| <img src="assets/logo-microsoft.svg" alt="Microsoft logo" width="44" /> | **Career Essentials in Generative AI** | Microsoft · Mar 2025 | [Verify](https://www.linkedin.com/learning/certificates/fb0ed7693f656787195d7975a05fc0ca7f6b96cce2d61b330ac79ca7c82b6e04/) |
+
+## What I do
+
+**AI Systems and RAG** · **Automation and Agents** · **Data Extraction and Lead Pipelines** · **Full-Stack Products**
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Apify-97D700?style=for-the-badge&logo=apify&logoColor=white" alt="Apify" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+## How I work
+
+**Process first, tool second.** Rank fixes by impact and feasibility. Monitoring, error handling and human approval where risk needs one. Production systems, not demos.
 
 <div align="center">
 
-**Build the route. Make the handoff dependable.**
+**Thank you for visiting.**
+
+Have a great time ahead.
 
 </div>
